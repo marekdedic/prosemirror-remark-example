@@ -42,7 +42,7 @@ const view = new EditorView(editor, {
   nodeViews: adapter.nodeViews(),
   state: EditorState.create({
     doc: adapter.parse(defaultContent),
-    plugins: [adapter.inputRulesPlugin(), adapter.keymapPlugin()],
+    plugins: adapter.plugins(),
     schema: adapter.schema(),
   }),
 });
