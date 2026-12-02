@@ -129,7 +129,7 @@ Extended link www.github.com here\n\
 ## Images\n\
 \n\
 ![Minion](https://octodex.github.com/images/minion.png)\n\
-![Stormtroopocat](https://octodex.github.com/images/stormtroopocat.jpg "The Stormtroopocat")\n\
+[![Stormtroopocat](https://octodex.github.com/images/stormtroopocat.jpg "The Stormtroopocat")](https://octodex.github.com/stormtroopocat/)\n\
 \n\
 Like links, Images also have a footnote style syntax\n\
 \n\
