@@ -2,7 +2,7 @@ import "prosemirror-view/style/prosemirror.css";
 import "prosemirror-example-setup/style/style.css";
 import "prosemirror-menu/style/menu.css";
 import "prosemirror-remark/style.css";
-import { GFMExtension } from "prosemirror-remark";
+import { GFMExtension, HTMLExtension } from "prosemirror-remark";
 import { EditorState } from "prosemirror-state";
 import { ProseMirrorUnified } from "prosemirror-unified";
 import { EditorView } from "prosemirror-view";
@@ -18,7 +18,7 @@ import { defaultContent } from "./defaultContent";
 const editor = document.querySelector("#editor");
 const preview = document.querySelector("#preview-container");
 
-const adapter = new ProseMirrorUnified([new GFMExtension()]);
+const adapter = new ProseMirrorUnified([new GFMExtension(), new HTMLExtension()]);
 
 async function updatePreview(source: string): Promise<void> {
   const file = await unified()

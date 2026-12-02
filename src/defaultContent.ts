@@ -138,4 +138,14 @@ Like links, Images also have a footnote style syntax\n\
 With a reference later in the document defining the URL location:\n\
 \n\
 [id]: https://octodex.github.com/images/dojocat.jpg  "The Dojocat"\n\
+\n\
+## Raw HTML\n\
+\n\
+Inline HTML: some <span class="highlight">highlighted</span> text and a <kbd>Ctrl</kbd>+<kbd>C</kbd> shortcut.\n\
+\n\
+Block HTML:\n\
+\n\
+<div class="note">\n\
+  <p>This is a block of <b>raw HTML</b>.</p>\n\
+</div>\n\
 ';
